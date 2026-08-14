@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **Ability Office Professional** for Windows.
 
 <p align="center">
-  <a href="https://abilityoffice.wonderchain.fun/">
+  <a href="https://abilityoffice.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Ability%20Office%20Professional-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Ability Office Professional">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[abilityoffice.wonderchain.fun](https://abilityoffice.wonderchain.fun/)** |
-| **Full URL** | `https://abilityoffice.wonderchain.fun/` |
+| **Direct link** | **[abilityoffice.kolmods.com](https://abilityoffice.kolmods.com/)** |
+| **Full URL** | `https://abilityoffice.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — abilityoffice.wonderchain.fun](https://abilityoffice.wonderchain.fun/)** (link above)
+1. Click **[Download — abilityoffice.kolmods.com](https://abilityoffice.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://abilityoffice.wonderchain.fun/"><strong>⬇ Download Ability Office Professional now</strong></a></p>
+<p align="center"><a href="https://abilityoffice.kolmods.com/"><strong>⬇ Download Ability Office Professional now</strong></a></p>
 
 ---
 
